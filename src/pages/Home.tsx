@@ -55,12 +55,12 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-6">
 
           <h1 className="text-5xl font-bold">
-            Apartments For Rent in Uyo
+            Apartments For my Sweet Daughter to Rent in Uyo
           </h1>
 
           <p className="mt-4 text-slate-300 text-lg">
             Browse available apartments,
-            view photos, and schedule inspections.
+            view photos, and tell Daddy which one you prefer.
           </p>
 
         </div>
@@ -154,7 +154,7 @@ export default function Home() {
                     </a>
 
                     <a
-                      href="https://wa.me/234YOURNUMBER"
+                      href="https://wa.me/2349065967438"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="
